@@ -16,7 +16,7 @@
 
 ## Dados
 
-- Dados de saúde são sensíveis (RGPD). No portfólio e na demo: **só dados inventados**.
+- Dados de saúde são sensíveis (RGPD). Na demo e em testes: **só dados inventados**.
 - Pessoas reais só com consentimento explícito delas e da família.
 - Nunca guardar segredos (chaves de API) no código nem no repositório.
 

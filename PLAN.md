@@ -56,7 +56,7 @@ Estado: já existe uma primeira versão de frontend, API, MCP, Docker e CI (feit
 - **Feito quando:** link público funciona e um push atualiza a app sozinho.
 
 ## Fase F — Apresentar
-- README com vídeo, diagrama e decisões; pitch para entrevistas.
+- README com vídeo, diagrama e decisões.
 
 ## Decisões em aberto
 - Pessoas que já não conseguem escolher um responsável ou dar consentimento: fora desta versão, levanta questões legais de representação.

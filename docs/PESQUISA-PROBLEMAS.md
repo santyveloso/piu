@@ -4,7 +4,7 @@ Segunda ronda, 17 dez 2026, feita em inglês. Substitui a primeira. Os dados por
 
 **Como ler as fontes**
 - **[L]** = página aberta e lida, pelo menos em parte. Nos fóruns, quase sempre só a primeira página de respostas.
-- **[R]** = só vista através do resumo da pesquisa. Confirmar antes de citar num pitch ou entrevista.
+- **[R]** = só vista através do resumo da pesquisa. Confirmar antes de citar.
 - Fóruns são relatos soltos: mostram que um problema existe, não quão comum é. Quase tudo é dos EUA e do Reino Unido.
 - **Não consultado:** Reddit (bloqueado). AgingCare, o fórum da Alzheimer's Society, o MetaFilter e as páginas da AARP e da Univ. Michigan recusaram a abertura, por isso ficam em [R].
 
