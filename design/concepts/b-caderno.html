@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conceito B — Caderno</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FBF8F3;--ink:#1F1A14;--muted:#6F655A;--line:#ECE4D8;--honey:#F2C14E;--green:#3E6B4F;--green-s:#E8F0EA;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:#E7E1D7;font-family:Inter,system-ui,sans-serif;color:var(--ink);display:flex;gap:40px;justify-content:center;padding:40px;flex-wrap:wrap}
+.label{width:100%;text-align:center;font:700 22px Inter;color:#4a4036;margin-bottom:-16px}
+.phone{width:390px;height:844px;background:var(--bg);border-radius:44px;overflow:hidden;position:relative;box-shadow:0 30px 60px rgba(40,30,20,.18),0 0 0 10px #1F1A14;display:flex;flex-direction:column}
+.status{height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-weight:700;font-size:15px}
+.top{display:flex;align-items:center;justify-content:space-between;padding:4px 20px 10px;border-bottom:1px solid var(--line)}
+.top .who{display:flex;align-items:center;gap:10px}.av{width:52px;height:52px;border-radius:50%;background:#FFF4D6;display:grid;place-items:center;overflow:hidden}
+.av img{width:62px;margin-top:8px}.top h1{font:700 24px Fraunces;margin:0}.top small{font-size:15px;color:var(--green);font-weight:600}
+.fam{display:flex}.fam span{width:36px;height:36px;border-radius:50%;border:3px solid var(--bg);margin-left:-10px;display:grid;place-items:center;font-size:15px;font-weight:700;color:#fff}
+.day{align-self:center;font-size:14px;color:var(--muted);font-weight:600;background:#F2ECE2;padding:4px 12px;border-radius:99px}
+.chat{flex:1;overflow:hidden;padding:14px 16px;display:flex;flex-direction:column;gap:14px}
+.line{display:flex;gap:8px;align-items:flex-end}.mini{width:34px;height:34px;flex:none;border-radius:50%;background:#FFF4D6;overflow:hidden;display:grid;place-items:center}.mini img{width:42px;margin-top:6px}
+.msg{max-width:80%;padding:13px 16px;border-radius:20px;font-size:19px;line-height:1.42}
+.bot{background:var(--card);border:1px solid var(--line)}.me{align-self:flex-end;background:var(--ink);color:#FBF8F3}
+.task{margin-left:42px;background:var(--card);border:1px solid var(--line);border-radius:22px;overflow:hidden;box-shadow:0 10px 24px rgba(40,30,20,.08)}
+.task .hd{padding:14px 16px;display:flex;gap:12px;align-items:center}.task h3{margin:0;font:700 19px Fraunces}.task p{margin:2px 0 0;color:var(--muted);font-size:16px}
+.steps{padding:4px 16px 14px;display:flex;flex-direction:column;gap:8px}
+.st{display:flex;gap:10px;align-items:center;font-size:16px;color:var(--muted)}.dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--line);display:grid;place-items:center;font-size:12px}
+.st.ok{color:var(--ink)}.st.ok .dot{background:var(--green);border-color:var(--green);color:#fff}
+.st.now{color:var(--ink);font-weight:700}.st.now .dot{border-color:var(--honey);background:#FFF4D6}
+.result{background:var(--green-s);padding:14px 16px;font-size:18px;font-weight:600;color:var(--green);display:flex;gap:10px;align-items:center}
+.sugs{display:flex;gap:8px;overflow:hidden;padding:0 16px 8px}.sug{white-space:nowrap;padding:10px 14px;border-radius:99px;background:#fff;border:1px solid var(--line);font-size:16px;font-weight:600}
+.composer{margin:0 12px 26px;background:#fff;border:1px solid var(--line);border-radius:30px;display:flex;align-items:center;gap:8px;padding:8px}
+.plus{width:48px;height:48px;border-radius:50%;background:#F2ECE2;display:grid;place-items:center;font-size:24px}
+.inp{flex:1;font-size:19px;color:#A69A8B}.talk{height:56px;padding:0 20px;border-radius:28px;background:var(--honey);display:flex;align-items:center;gap:8px;font-weight:700;font-size:18px}
+h2{font:700 30px Fraunces;margin:6px 22px 2px}.sub{margin:0 22px 16px;color:var(--muted);font-size:17px}
+.feed{padding:0 16px;display:flex;flex-direction:column;gap:10px;flex:1}
+.ev{background:#fff;border:1px solid var(--line);border-radius:18px;padding:14px 16px;display:flex;gap:12px}
+.ev .e{font-size:22px}.ev h4{margin:0;font-size:17px}.ev p{margin:2px 0 0;font-size:15px;color:var(--muted)}.ev time{margin-left:auto;font-size:14px;color:var(--muted);white-space:nowrap}
+.alert{border-color:#F0C9A8;background:#FFF6EF}
+.ask{margin:10px 16px 26px;background:var(--ink);color:#fff;border-radius:22px;padding:16px;display:flex;gap:12px;align-items:center;font-size:17px}
+.ask .mini{width:42px;height:42px}
+</style></head><body>
+<div class="label">B · Caderno — chat a sério, cartões de tarefa com passos, família visível</div>
+<div class="phone">
+ <div class="status"><span>9:41</span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><rect x="4" y="9" width="12" height="6" rx="1" fill="currentColor"/></svg></span></div>
+ <div class="top"><div class="who"><div class="av"><img src="../../apps/web/public/states/idle.webp"></div><div><h1>Piu</h1><small>● disponível</small></div></div>
+  <div class="fam"><span style="background:#C27B5B">A</span><span style="background:#5B7FC2">R</span><span style="background:#8A6FB5">+1</span></div></div>
+ <div class="chat">
+  <div class="msg me">Marca-me uma consulta no centro de saúde</div>
+  <div class="line"><div class="mini"><img src="../../apps/web/public/states/speaking.webp"></div><div class="msg bot">Feito! Liguei para lá:</div></div>
+  <div class="task"><div class="hd"><div style="font-size:26px"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><div><h3>Marcar consulta</h3><p>Centro de Saúde · 21 845 3200</p></div></div>
+   <div class="steps"><div class="st ok"><div class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="m5 12 5 5 9-10"/></svg></div>Autorizou a chamada</div><div class="st ok"><div class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="m5 12 5 5 9-10"/></svg></div>Falou com a receção</div><div class="st ok"><div class="dot"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="m5 12 5 5 9-10"/></svg></div>Adicionado à agenda</div></div>
+   <div class="result"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg> Sexta, 19 dez · 10h00 · Dr.ª Sousa</div></div>
+  <div class="line"><div class="mini"><img src="../../apps/web/public/states/happy.webp"></div><div class="msg bot">Quer que avise a Ana para a ir levar?</div></div>
+ </div>
+ <div class="sugs"><div class="sug">Sim, avisa a Ana</div><div class="sug">Não é preciso</div><div class="sug">Lembra-me na véspera</div></div>
+ <div class="composer"><div class="plus">＋</div><div class="inp">Escrever…</div><div class="talk"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg> Falar</div></div>
+</div>
+<div class="phone">
+ <div class="status"><span>9:41</span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><rect x="4" y="9" width="12" height="6" rx="1" fill="currentColor"/></svg></span></div>
+ <h2>A Mãe, hoje</h2><p class="sub">Vista da Ana · acompanhamento</p>
+ <div class="feed">
+  <div class="ev"><div class="e"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M10.5 20.5a5 5 0 0 1-7-7l6-6a5 5 0 0 1 7 7z"/><path d="m8.5 8.5 7 7"/></svg></div><div><h4>Tomou o comprimido da manhã</h4><p>Confirmou com um toque</p></div><time>9:04</time></div>
+  <div class="ev"><div class="e"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg></div><div><h4>Consulta marcada</h4><p>Sexta, 19 dez, 10h · pelo Piu</p></div><time>10:12</time></div>
+  <div class="ev"><div class="e"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></div><div><h4>Leu uma carta da EDP</h4><p>Conta de 48,20 € · lembrete para sexta</p></div><time>11:30</time></div>
+  <div class="ev alert"><div class="e"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M12 4 2.5 20h19z"/><path d="M12 10v4M12 17h.01"/></svg></div><div><h4>Comprimido da noite por confirmar</h4><p>Lembrado às 21h e 21h30</p></div><time>21:40</time></div>
+ </div>
+ <div class="ask"><div class="mini"><img src="../../apps/web/public/states/thinking.webp"></div>Perguntar ao Piu: “Como esteve a mãe esta semana?”</div>
+</div>
+</body></html>

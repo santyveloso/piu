@@ -1,0 +1,51 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: piu
+      POSTGRES_USER: piu
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-piu_dev_only}
+    ports:
+      - "5432:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+
+  api:
+    build:
+      context: ../apps/api
+      dockerfile: ../../infra/Dockerfile.api
+    environment:
+      DATABASE_URL: postgresql+psycopg://piu:${POSTGRES_PASSWORD:-piu_dev_only}@db:5432/piu
+      FAMILY_PIN: ${FAMILY_PIN:-1234}
+      TTS_PROVIDER: ${TTS_PROVIDER:-none}
+    ports:
+      - "8000:8000"
+    depends_on:
+      - db
+
+  mcp:
+    build:
+      context: ../apps/mcp
+      dockerfile: ../../infra/Dockerfile.mcp
+    environment:
+      DATABASE_URL: postgresql+psycopg://piu:${POSTGRES_PASSWORD:-piu_dev_only}@db:5432/piu
+      MCP_TRANSPORT: streamable-http
+      MCP_PORT: 8001
+    ports:
+      - "8001:8001"
+    depends_on:
+      - db
+
+  web:
+    build:
+      context: ../apps/web
+      dockerfile: ../../infra/Dockerfile.web
+    ports:
+      - "8080:80"
+    volumes:
+      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+    depends_on:
+      - api
+
+volumes:
+  pgdata:

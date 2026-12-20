@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "piu": {
+      "command": "/path/to/piu/apps/api/.venv/bin/python",
+      "args": ["/path/to/piu/apps/mcp/server.py"],
+      "env": {
+        "DATABASE_URL": "postgresql+psycopg://postgres@localhost:5432/piu"
+      }
+    }
+  }
+}

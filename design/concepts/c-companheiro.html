@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Conceito C — Companheiro</title>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#24311F;--muted:#5E6B58;--honey:#F0BE45;--cream:#FFFBF2}
+*{box-sizing:border-box}body{margin:0;background:#DCE3D5;font-family:Nunito,system-ui,sans-serif;color:var(--ink);display:flex;gap:40px;justify-content:center;padding:40px;flex-wrap:wrap}
+.label{width:100%;text-align:center;font-weight:800;font-size:22px;color:#3d4a37;margin-bottom:-16px}
+.phone{width:390px;height:844px;border-radius:44px;overflow:hidden;position:relative;box-shadow:0 30px 60px rgba(30,45,25,.22),0 0 0 10px #24311F;display:flex;flex-direction:column;background:radial-gradient(120% 70% at 50% 28%,#FFF3D1 0%,#F6E7C3 38%,#C9DAB9 100%)}
+.status{height:44px;display:flex;justify-content:space-between;align-items:center;padding:0 28px;font-weight:800;font-size:15px}
+.top{display:flex;justify-content:space-between;padding:4px 20px}.pill{background:rgba(255,255,255,.7);border-radius:99px;padding:8px 14px;font-weight:800;font-size:16px;backdrop-filter:blur(8px)}
+.stage{display:flex;flex-direction:column;align-items:center;margin-top:6px}
+.bird{width:250px;height:250px;object-fit:contain;filter:drop-shadow(0 18px 24px rgba(120,90,30,.28))}
+.state{margin-top:-6px;display:flex;gap:6px;align-items:center;font-weight:800;color:var(--muted);font-size:16px}
+.wave{display:flex;gap:3px;align-items:center}.wave i{width:4px;border-radius:2px;background:var(--honey)}
+.bubble{margin:14px 20px 0;background:var(--cream);border-radius:28px;padding:18px 20px;font-size:22px;line-height:1.38;font-weight:700;box-shadow:0 10px 30px rgba(60,50,20,.12);position:relative}
+.bubble:before{content:"";position:absolute;top:-10px;left:50%;margin-left:-12px;border:12px solid transparent;border-top:0;border-bottom-color:var(--cream)}
+.actions{display:flex;gap:10px;margin:14px 20px 0}.act{flex:1;height:60px;border-radius:20px;border:0;font:900 20px Nunito}
+.a1{background:var(--ink);color:#fff}.a2{background:rgba(255,255,255,.75);color:var(--ink)}
+.sheet{margin-top:auto;background:var(--cream);border-radius:30px 30px 0 0;padding:10px 16px 26px;box-shadow:0 -10px 30px rgba(40,50,30,.12)}
+.grab{width:44px;height:5px;border-radius:3px;background:#D9D0BE;margin:0 auto 10px}
+.hist{display:flex;align-items:center;justify-content:space-between;font-size:16px;font-weight:800;color:var(--muted);margin:0 4px 10px}
+.bar{display:flex;gap:10px;align-items:center}.kb{width:60px;height:60px;border-radius:20px;background:#F1EADB;display:grid;place-items:center;font-size:24px}
+.big{flex:1;height:72px;border-radius:36px;background:var(--honey);display:flex;align-items:center;justify-content:center;gap:10px;font-weight:900;font-size:22px;box-shadow:0 10px 20px rgba(200,150,40,.35)}
+/* call screen */
+.call{background:linear-gradient(180deg,#2E3B29,#1C2519);color:#F4EFE3}
+.call .pill{background:rgba(255,255,255,.12);color:#F4EFE3}
+.ring{width:270px;height:270px;border-radius:50%;margin:20px auto 0;display:grid;place-items:center;background:radial-gradient(circle,#3F5137 55%,transparent 56%),radial-gradient(circle,rgba(240,190,69,.18) 0 70%,transparent 71%)}
+.ring img{width:210px;filter:drop-shadow(0 14px 20px rgba(0,0,0,.35))}
+.call h1{text-align:center;margin:14px 0 2px;font-size:26px}.call .who{text-align:center;color:#BFC9B4;font-size:17px;font-weight:700}
+.trans{margin:18px 16px 0;background:rgba(255,255,255,.07);border-radius:22px;padding:14px 16px;display:flex;flex-direction:column;gap:10px;font-size:17px}
+.trans b{color:var(--honey)}.trans .r{color:#D8DDD0}
+.end{margin:auto 20px 30px;display:flex;gap:12px}.end div{flex:1;height:64px;border-radius:22px;display:grid;place-items:center;font-weight:900;font-size:19px}
+</style></head><body>
+<div class="label">C · Companheiro — o Piu é o ecrã; histórico desliza de baixo</div>
+<div class="phone">
+ <div class="status"><span>9:41</span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><rect x="4" y="9" width="12" height="6" rx="1" fill="currentColor"/></svg></span></div>
+ <div class="top"><div class="pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg> Hoje · 3</div><div class="pill"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.5 3.4-5.5 6.5-5.5s5.7 2 6.5 5.5"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.6c2.6.2 4.6 2 5.3 4.9"/></svg> Família</div></div>
+ <div class="stage"><img class="bird" src="../../apps/web/public/states/reminder.webp">
+  <div class="state"><span class="wave"><i style="height:8px"></i><i style="height:16px"></i><i style="height:11px"></i><i style="height:18px"></i><i style="height:9px"></i></span> a falar</div></div>
+ <div class="bubble">Bom dia, Maria! São 9 horas — é a hora do comprimido da manhã.</div>
+ <div class="actions"><button class="act a1"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="m5 12 5 5 9-10"/></svg> Já tomei</button><button class="act a2">Daqui a 15 min</button></div>
+ <div class="sheet"><div class="grab"></div><div class="hist"><span>↑ Ver conversa</span><span>ontem: carta da EDP</span></div>
+  <div class="bar"><div class="kb"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="2" y="6" width="20" height="12" rx="2"/><path d="M6 10h.01M10 10h.01M14 10h.01M18 10h.01M7 14h10"/></svg></div><div class="big"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg> Carregue para falar</div></div></div>
+</div>
+<div class="phone call">
+ <div class="status"><span>9:41</span><span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><rect x="2" y="7" width="18" height="10" rx="2"/><path d="M22 11v2"/><rect x="4" y="9" width="12" height="6" rx="1" fill="currentColor"/></svg></span></div>
+ <div class="top"><div class="pill">● A ligar em seu nome</div><div class="pill">02:14</div></div>
+ <div class="ring"><img src="../../apps/web/public/states/speaking.webp"></div>
+ <h1>Centro de Saúde</h1><div class="who">Alvalade · a marcar consulta</div>
+ <div class="trans">
+  <div class="r"><b>Receção:</b> Temos sexta às 10h com a Dr.ª Sousa.</div>
+  <div><b>Piu:</b> Perfeito, fica para sexta às 10h em nome da Maria Silva.</div>
+  <div class="r"><b>Receção:</b> Está marcado.</div>
+ </div>
+ <div class="end"><div style="background:rgba(255,255,255,.12)"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="vertical-align:-4px"><path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg> Ouvir</div><div style="background:#C2553F">Desligar</div></div>
+</div>
+</body></html>

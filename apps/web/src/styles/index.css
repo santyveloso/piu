@@ -1,0 +1,140 @@
+/* Base da página e menu de teste. O aspeto da app está em app.css. */
+
+:root {
+  --border-dashed: rgba(255, 255, 255, 0.24);
+  --border-subtle: rgba(255, 255, 255, 0.08);
+  --honey: #e8b84b;
+  --ink-dark: #1d160f;
+  --sage: #3f6b49;
+  --surface-elevated: #272522;
+  --text-primary: #f6f2ec;
+  --text-secondary: #b8b0a4;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: #f4f5f2;
+  -webkit-font-smoothing: antialiased;
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Menu de teste (Shift+D): só para quem constrói */
+.debug-panel {
+  position: fixed;
+  left: 12px;
+  right: 12px;
+  bottom: max(106px, calc(96px + env(safe-area-inset-bottom)));
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 14px;
+  border-radius: 20px;
+  background: rgba(30, 29, 27, 0.96);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  z-index: 30;
+}
+
+.debug-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.debug-title {
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--text-secondary);
+}
+
+.debug-close {
+  border: 1px solid var(--border-subtle);
+  border-radius: 10px;
+  background: var(--surface-elevated);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.debug-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.debug-chip {
+  border: 1px solid var(--border-subtle);
+  border-radius: 12px;
+  background: var(--surface-elevated);
+  color: var(--text-primary);
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px 8px;
+  cursor: pointer;
+}
+
+.debug-chip--active {
+  background: var(--honey);
+  border-color: var(--honey);
+  color: var(--ink-dark);
+}
+
+.debug-reset {
+  width: 100%;
+  margin-top: 10px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--sage);
+  color: #fffdf9;
+  font-family: inherit;
+  font-size: 16px;
+  font-weight: 600;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.debug-family {
+  width: 100%;
+  margin-top: 8px;
+  border: 1px dashed var(--border-dashed);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 15px;
+  font-weight: 600;
+  padding: 10px;
+  cursor: pointer;
+}
