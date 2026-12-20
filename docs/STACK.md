@@ -12,7 +12,6 @@ Regra: cada tecnologia tem de ter uma razão real no produto. Se não encaixar, 
 | **PostgreSQL** | Utilizadores, lembretes, tomas, contactos | 9 |
 | **React** | App web: ecrã do idoso + painel da família | 6 |
 | **Docker** | Empacotar API, MCP e base de dados | 12 |
-| **CI/CD (GitHub Actions)** | Testes + deploy automático a cada alteração | 9 |
 | **AWS** | Tem de estar ligado 24/7: um lembrete às 9h não pode depender do Mac | 11 |
 | **Telefonia (Twilio) + voz em tempo real** | O Piu liga para marcar consultas e fala ao telefone | — (diferenciador) |
 
